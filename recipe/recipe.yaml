@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: django-health-check
-  version: "4.11.4"
+  version: 4.11.4
   python_min: "3.14"
 
 package:
@@ -11,7 +11,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/django_health_check-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/d/django-health-check/django_health_check-${{ version }}.tar.gz
   sha256: 47eb41f72edd307c1b6d70b71e10930ffb7ffcb5bbdc208a4dff86e7abfc674d
 
 build:
